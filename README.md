@@ -19,7 +19,7 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 - [x] [Client와 회사코드, 관리회계영역의 역할과 관계](basic/Client와%20회사코드,%20관리회계영역의%20역할과%20관계.md)
 - [x] [플랜트, 저장위치, 구매조직, 영업영역의 구분](basic/플랜트,저장위치,구매조직,영업영역의%20구분.md)
 - [x] [마스터 데이터와 트랜잭션 데이터](basic/마스터%20데이터와%20트랜잭션%20데이터.md)
-- [ ] Business Partner와 Customer, Supplier의 관계
+- [x] [Business Partner와 Customer, Supplier의 관계](basic/Business%20Partner와%20Customer,%20Supplier의%20관계.md)
 - [ ] 회계연도, 회계연도 변형, 정상기간, 특별기간
 - [ ] Header/Item 구조와 문서 간 참조
 - [ ] 업무 이벤트와 회계 전표 발생 시점
