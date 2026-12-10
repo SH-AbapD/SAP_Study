@@ -38,8 +38,8 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 - [ ] 증빙일, 전기일, 회계연도, 회계기간의 차이
 - [ ] Document Type과 Posting Key
 - [ ] Tax Code와 매입·매출 부가세 전표
-- [ ] AP: 공급업체 채무, 지급, 미결항목·반제
-- [ ] AR: 고객 채권, 수금, 미결항목·반제
+- [ ] AP: 공급업체 채무, 지급, 미결항목,반제
+- [ ] AR: 고객 채권, 수금, 미결항목,반제
 - [ ] 부분반제와 잔여항목 처리
 - [ ] GR/IR 계정과 입고, 송장 간 차이
 - [ ] 역분개와 원본 전표 추적
@@ -160,7 +160,7 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 
 - [x] [RAP 전체 구성과 Managed/Unmanaged의 차이](RAP/RAP%20전체%20구성과%20Managed,Unmanaged의%20차이.md)
 - [x] [Root와 Child, Business Object의 경계](RAP/Root와%20Child,%20Business%20Object의%20경계.md)
-- [ ] Composition과 Association의 선택 기준
+- [x] [Composition과 Association의 선택 기준](RAP/Composition과%20Association의%20선택%20기준.md)
 - [ ] Interface/Projection 계층과 서비스 노출
 - [ ] Behavior Definition과 Behavior Implementation
 - [ ] strict(2)와 UUID 기술키, 업무번호 분리
