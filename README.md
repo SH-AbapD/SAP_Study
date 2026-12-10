@@ -158,8 +158,8 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 
 목표: 업무 객체의 구조, 동작, 저장, 권한, 검증 흐름을 설명한다.
 
-- [x] [RAP 전체 구성과 Managed/Unmanaged의 차이](RAP/RAP%20전체%20구성과%20Managed/Unmanaged의%20차이.md)
-- [ ] Root와 Child, Business Object의 경계
+- [x] [RAP 전체 구성과 Managed/Unmanaged의 차이](RAP/RAP%20전체%20구성과%20Managed,Unmanaged의%20차이.md)
+- [x] [Root와 Child, Business Object의 경계](RAP/Root와%20Child,%20Business%20Object의%20경계.md)
 - [ ] Composition과 Association의 선택 기준
 - [ ] Interface/Projection 계층과 서비스 노출
 - [ ] Behavior Definition과 Behavior Implementation
