@@ -6,10 +6,11 @@ RAP에서 strict ( 2 )는 Behavior Definition(BDEF)과 그 구현에 적용하�
 
 | 구분 | 적용되는 규칙 |
 |---|---|
-| strict ( 1 ) | 기본 strict 모드. BO가 제공할 생성/수정/삭제 동작을 명시하고, Root와 Child의 잠금 및 권한 관계를 정의하도록 요구 |
-| strict ( 2 ) | 버전 1의 검사를 모두 포함하고 추가 규칙을 적용. BO를 확장용(C0)이나 ABAP Cloud 개발용(C1)으로 릴리스하려면 기본 BDEF와 Projection BDEF에 strict ( 2 )가 필요 |
+| <code>strict ( 1 )</code> | 기본 strict 모드. BO가 제공할 생성/수정/삭제 동작을 명시하고, Root와 Child의 잠금 및 권한 관계를 정의하도록 요구 |
+| <code>strict ( 2 )</code> | 버전 1의 검사를 모두 포함하고 추가 규칙을 적용. BO를 확장용(C0)이나 ABAP Cloud 개발용(C1)으로 릴리스하려면 기본 BDEF와 Projection BDEF에 strict ( 2 )가 필요 |
 
 C0 ( Extend ) : 원본을 직접 수정하지 않고, 제공자가 열어 둔 확장 지점에 필드나 동작을 추가 가능
+
 C1 ( Use System-Internally ) : 같은 SAP 시스템의 다른 소프트웨어 컴포넌트에서 공개된 인터페이스를 통해 데이터나 기능 사용 가능
 
 ## UUID 기술키와 업무번호의 차이
@@ -20,7 +21,9 @@ C1 ( Use System-Internally ) : 같은 SAP 시스템의 다른 소프트웨어 �
 | 사용처 | BO의 키, 다른 데이터에서 해당 인스턴스를 참조할 때 | 화면 표시, 검색, 업무상 참조 |
 | 부여 방식 | Managed BO에서 RAW(16) 키에 readonly와 numbering : managed를 지정하면 RAP가 생성 시 부여 | 업무에서 정한 형식, 채번 시점, 유일성 범위에 따라 부여 |
 
-두 값을 분리하면 BO를 먼저 식별하고 업무번호는 필요한 시점에 부여할 수 있다. 기술키인 UUID가 고유하더라도 업무번호의 중복 방지는 별도로 설계해야 한다.
+두 값을 분리하면 BO를 먼저 식별하고 업무번호는 필요한 시점에 부여할 수 있다.
+
+기술키인 UUID가 고유하더라도 업무번호의 중복 방지는 별도로 설계해야 한다.
 
 ## 내 프로젝트에서는 왜 UUID와 사번을 분리했나?
 
