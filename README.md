@@ -161,8 +161,8 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 - [x] [RAP 전체 구성과 Managed/Unmanaged의 차이](RAP/RAP%20전체%20구성과%20Managed,Unmanaged의%20차이.md)
 - [x] [Root와 Child, Business Object의 경계](RAP/Root와%20Child,%20Business%20Object의%20경계.md)
 - [x] [Composition과 Association의 선택 기준](RAP/Composition과%20Association의%20선택%20기준.md)
-- [ ] Interface/Projection 계층과 서비스 노출
-- [ ] Behavior Definition과 Behavior Implementation
+- [x] [Interface/Projection 계층과 서비스 노출](RAP/Interface,Projection%20계층과%20서비스%20노출.md)
+- [ ] Behavior Definition과 Behavior Implementatio
 - [ ] strict(2)와 UUID 기술키, 업무번호 분리
 - [ ] Managed Numbering과 수동 채번
 - [ ] key, %key, %tky의 구분
