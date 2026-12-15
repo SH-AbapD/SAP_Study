@@ -11,7 +11,10 @@ SAP 업무 문서는 보통 Header에 공통 정보를 두고, Item에 행별 �
 ├─ Item 001: 차변 소모품비 50,000원
 └─ Item 002: 대변 현금     50,000원
 
-Header에는 어느 회사가 언제 전기했는지 기록한다. Item에는 어느 계정에 얼마를 차변이나 대변으로 기록했는지 담는다. 이 전표는 Header 1건과 Item 2건으로 구성된다. 전표번호 001은 Header에 들어가는 필드 값 하나다.
+Header에는 어느 회사가 언제 전기했는지 기록한다. Item에는 어느 계정에 얼마를 차변이나 대변으로 기록했는지 담는다. 이 전표는 Header 1건과 Item 2건으로 구성된다.
+
+전표번호 001은 Header에 들어가는 필드 값 하나다.
+
 ## DB에서는 Header와 Item을 어떻게 연결하나?
 
 FI 회계전표의 예에서는 BKPF에 Header를, BSEG에 Item을 저장한다. BSEG의 각 행에는 계정과 금액뿐 아니라 어느 Header에 속하는지 확인할 수 있는 전표 키도 들어 있다.
@@ -28,9 +31,11 @@ FI 회계전표의 예에서는 BKPF에 Header를, BSEG에 Item을 저장한다.
 
 직접 전표 형태의 RAP BO를 설계한다면 Header와 Item을 각각 별도의 Interface View로 만들고, 둘을 하나의 BO로 묶는다.
 
-1. Interface 계층: Header를 Root로 두고 composition으로 Item을 연결한다. Item에서는 association to parent로 자신이 속한 Header를 가리킨다. 이때 Item에 들어 있는 헤더 키가 연결 조건이 된다.
-2. Projection 계층: Header와 Item의 Projection View를 각각 만든다. Header Projection의 Item 연결이 Item Projection을 가리키도록 redirected to composition child로 지정하고, Item 쪽 부모 관계도 redirected to parent로 이어준다.
-3. 서비스와 화면: 두 Projection을 OData 서비스에 노출한다. Fiori elements에서는 Header 상세 화면에 Item을 가리키는 Facet을 설정해 하위 내역을 표로 표시할 수 있다. 
+Interface 계층: Header를 Root로 두고 composition으로 Item을 연결한다. Item에서는 association to parent로 자신이 속한 Header를 가리킨다. 이때 Item에 들어 있는 헤더 키가 연결 조건이 된다.
+
+Projection 계층: Header와 Item의 Projection View를 각각 만든다. Header Projection의 Item 연결이 Item Projection을 가리키도록 redirected to composition child로 지정하고, Item 쪽 부모 관계도redirected to parent로 이어준다.
+
+서비스와 화면: 두 Projection을 OData 서비스에 노출한다. Fiori elements에서는 Header 상세 화면에 Item을 가리키는 Facet을 설정해 하위 내역을 표로 표시할 수 있다. 
 
 위 전표 001을 역분개한다면, 원전표 001과 별도의 역분개 전표가 연결된다. 원전표와 역분개 전표는 각자 Header와 Item을 가진 문서다. 이 연결을 따라가면 어떤 전표의 회계 효과가 취소됐는지 확인할 수 있다.
 
@@ -38,3 +43,20 @@ FI 회계전표의 예에서는 BKPF에 Header를, BSEG에 Item을 저장한다.
 |---|---|
 | 이 회계 라인은 어느 전표에 속하나? | Item → 자기 문서의 Header |
 | 이 역분개 전표는 어느 원전표를 취소했나? | 역분개 전표 → 다른 문서인 원전표 |
+
+## 문서 간 참조는 어떻게 기록하나?
+
+문서 간 참조는 별도의 문서 두 건 사이에 상대 문서를 찾아갈 수 있는 정보를 남기는 것이다. 회계전표 001을 역분개하면 SAP는 원전표를 남겨 두고, 
+
+그 전기의 효과를 상쇄하는 역분개 전표 002를 별도로 생성한다. 두 전표는 각각 자기 Header와 Item을 가진다.
+
+같은 회사코드 1000에서 두 전표를 모두 2026 회계연도에 전기했다고 가정한다. 원전표 001의 Header에 기록된 역분개 전표번호 002와 역분개 전표의 회계연도 2026를 보면,
+
+어느 전표가 원전표를 취소했는지 찾을 수 있다. 전표번호는 회계연도가 달라지면 재사용될 수 있으므로, 참조할 때 회계연도도 함께 확인한다.
+
+| 관계 | 가리키는 대상 | RAP에서 표현한다면 |
+|---|---|---|
+| Item → 자기 Header | 전표 001의 회계 라인이 속한 Header 001 | 한 문서의 구성 관계이므로 Composition과 association to parent로 표현 |
+| 원전표 Header → 역분개 전표 Header | 전표 001의 전기 효과를 취소한 별도 전표 002 | 같은 Header 엔티티의 다른 행을 일반 Association으로 참조 |
+
+이 예시는 문서 전체를 가리키는 Header 수준 참조다. 특정 행까지 연결해야 하는 업무에서는 상대 문서의 키와 Item 번호를 함께 참조한다.
