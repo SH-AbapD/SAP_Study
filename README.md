@@ -20,7 +20,7 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 - [x] [플랜트, 저장위치, 구매조직, 영업영역의 구분](basic/플랜트,저장위치,구매조직,영업영역의%20구분.md)
 - [x] [마스터 데이터와 트랜잭션 데이터](basic/마스터%20데이터와%20트랜잭션%20데이터.md)
 - [x] [Business Partner와 Customer, Supplier의 관계](basic/Business%20Partner와%20Customer,%20Supplier의%20관계.md)
-- [ ] Header/Item 구조와 문서 간 참조
+- [x] [Header/Item 구조와 문서 간 참조](basic/Header,Item%20구조와%20문서%20간%20참조.md)
 - [ ] 업무 이벤트와 회계 전표 발생 시점
 - [ ] 구매부터 지급까지의 P2P 흐름
 - [ ] 판매부터 수금까지의 O2C 흐름
