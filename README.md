@@ -165,7 +165,7 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 - [x] [Behavior Definition과 Behavior Implementation](RAP/Behavior%20Definition과%20Behavior%20Implementation.md)
 - [x] [RAP Behavior Pool의 Handler와 Saver](RAP/RAP%20Behavior%20Pool의%20Handler와%20Saver.md)
 - [x] [strict(2)와 UUID 기술키, 업무번호 분리](RAP/strict(2)와%20UUID%20기술키,%20업무번호%20분리.md)
-- [ ] Managed Numbering과 수동 채번
+- [x] [Managed Numbering과 수동 채번](RAP/Managed%20Numbering과%20수동%20채번.md)
 - [ ] key, %key, %tky의 구분
 - [ ] Determination과 Validation의 역할, 실행 시점
 - [ ] 파라미터가 있는 Action과 상태 전이
