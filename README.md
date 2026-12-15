@@ -20,7 +20,6 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 - [x] [플랜트, 저장위치, 구매조직, 영업영역의 구분](basic/플랜트,저장위치,구매조직,영업영역의%20구분.md)
 - [x] [마스터 데이터와 트랜잭션 데이터](basic/마스터%20데이터와%20트랜잭션%20데이터.md)
 - [x] [Business Partner와 Customer, Supplier의 관계](basic/Business%20Partner와%20Customer,%20Supplier의%20관계.md)
-- [ ] 회계연도, 회계연도 변형, 정상기간, 특별기간
 - [ ] Header/Item 구조와 문서 간 참조
 - [ ] 업무 이벤트와 회계 전표 발생 시점
 - [ ] 구매부터 지급까지의 P2P 흐름
@@ -33,6 +32,7 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 
 목표: 업무 사건이 어떤 계정과 전표로 기록되는지 설명한다.
 
+- [ ] 회계연도, 회계연도 변형, 정상기간, 특별기간
 - [ ] G/L Account와 계정과목표, 계정 유형
 - [ ] Journal Entry의 Header/Item과 차변, 대변
 - [ ] 증빙일, 전기일, 회계연도, 회계기간의 차이
@@ -167,7 +167,7 @@ SAP ERP 업무와 ABAP, RAP 개발을 공부하며 이해한 내용을 정리합
 - [x] [strict(2)와 UUID 기술키, 업무번호 분리](RAP/strict(2)와%20UUID%20기술키,%20업무번호%20분리.md)
 - [x] [Managed Numbering과 수동 채번](RAP/Managed%20Numbering과%20수동%20채번.md)
 - [x] [key, %key, %tky의 구분](RAP/key,%20%key,%20%tky의%20구분.md)
-- [ ] %cid와 %pid
+- [x] [%cid와 %pid](RAP/%cid와%20%pid.md)
 - [ ] Determination과 Validation의 역할, 실행 시점
 - [ ] 파라미터가 있는 Action과 상태 전이
 - [ ] Interaction Phase와 Save Sequence
