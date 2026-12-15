@@ -44,6 +44,7 @@ cl_numberrange_runtime=>number_get(
 | 비키 업무번호를 생성할 때 채움 | CREATE를 트리거로 하는 Determination에서 번호를 구한 뒤, 같은 트랜잭션의 버퍼에 UPDATE로 값을 채울 수 있음 |
 
 Early Numbering : CREATE 요청 → FOR NUMBERING에서 100001 발급 → 버퍼에서 100001로 식별 → 나중에 DB 저장
+
 Late Numbering : CREATE 요청 → 버퍼에서 임시 식별자로 관리 → 저장 전 검증 통과 → ADJUST_NUMBERS에서 100001 발급 → DB 저장
 
 Early vs Late : "저장 전에도 최종 키가 필요한가"가 선택 기준. create 직후부터 기본키로 데이터를 조회한다면 Early, 저장 전 검증을 통과한 건에만 최종 번호를 부여하고 싶다면 Late
